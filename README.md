@@ -1,6 +1,6 @@
 ## Hi there, I'm Constantin 👋
 
-I am a 6th semester B.Sc. Information Systems student @ KIT (Karlsruhe Institute of Technology), passionate about learning cool new stuff.
+I am a 7th semester B.Sc. Information Systems student @ KIT (Karlsruhe Institute of Technology), passionate about learning cool new stuff.
 
 ### I’m currently learning ...
 - Computer Organization and Architecture
